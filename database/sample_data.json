@@ -1,0 +1,15 @@
+{
+  "demo_user": {
+    "email": "admin@acwa.local",
+    "password": "ChangeMe123!"
+  },
+  "sample_project": {
+    "name": "Zero Trust Training Lab",
+    "description": "Safe virtual network for autonomous red/blue team simulation."
+  },
+  "safety_model": {
+    "real_targets_allowed": false,
+    "payload_execution": false,
+    "network_actions": "simulated events only"
+  }
+}
